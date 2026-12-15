@@ -7,13 +7,13 @@
 	<parent>
 		<groupId>net.litetex</groupId>
 		<artifactId>src</artifactId>
-		<version>1.0.0-SNAPSHOT</version>
+		<version>1.0.1-SNAPSHOT</version>
 	</parent>
 	
-	<artifactId>template-placeholder</artifactId>
+	<artifactId>lazy-constants-compat</artifactId>
 	<packaging>jar</packaging>
 
-	<name>template-placeholder</name>
-	<description>template-placeholder</description>
+	<name>lazy-constants-compat</name>
+	<description>lazy-constants-compat</description>
 
 </project>
